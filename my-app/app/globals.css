@@ -1,14 +1,16 @@
 @import "tailwindcss";
 
+/* Цвета по умолчанию */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #496937; /* твой зелёный фон */
+  --foreground: #ffffff; /* белый текст */
 }
 
+/* Убираем тёмную тему, чтобы не подменялось */
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #496937; /* остаётся тем же зелёным */
+    --foreground: #ffffff;
   }
 }
 
